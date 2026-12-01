@@ -50,6 +50,11 @@
             <p class="text-base font-semibold">AI と一緒に自分のHPを作っています。</p>
           </div>
         </div>
+
+        <button id="more-btn" class="btn btn-primary btn-sm mt-3">もっと見る</button>
+        <p id="more-text" class="hidden text-left w-full text-sm text-base-content/80 mt-2 max-w-md">
+          実はラーメンの食べ歩きだけでなく、休日のゲームとエナジードリンクも欠かせません！これからも新しいWeb技術をどんどん学んでいきます。
+        </p>
       </div>
     </section>
 
@@ -90,7 +95,7 @@
       <h2 class="text-2xl font-bold text-base-content border-l-4 border-emerald-500 pl-3">最近学んでいること</h2>
       <div class="card bg-base-100 shadow-md border border-base-300 p-6 flex flex-col md:flex-row items-center gap-6">
         <div class="text-5xl bg-emerald-100 p-4 rounded-2xl">💡</div>
-        <div class="space-y-2 text-center md:text-left">
+        <div class="space-y-2 text-left">
           <h3 class="text-xl font-bold text-base-content">AIを使ったHPの作り方</h3>
           <p class="text-sm text-base-content/70 leading-relaxed">
             AIツールを活用しながら、効率的にWebサイトをデザイン・コーディングする手順を学んでいます。
@@ -124,5 +129,16 @@
     </aside>
   </footer>
 
+  <script>
+    // HTMLから「もっと見る」ボタンの要素を取得する
+    const moreBtn = document.getElementById('more-btn'); // ①
+    // HTMLから隠れているテキストの要素を取得する
+    const moreText = document.getElementById('more-text');
+    // ボタンがクリックされたときの処理を登録する
+    moreBtn.addEventListener('click', () => { // ②
+      // テキストの hidden クラスを付け外しして表示・非表示を切り替える
+      moreText.classList.toggle('hidden'); // ③
+    });
+  </script>
 </body>
 </html>
